@@ -1,84 +1,90 @@
-# Matias Bloisi
+# Matías Bloisi
 
-<p align="center">
-  Frontend Engineer from Argentina building web and mobile products with React, Next.js and React Native.
-</p>
+Frontend and full stack developer based in Buenos Aires, Argentina.
 
-<p align="center">
-  <a href="mailto:matiibloisi@gmail.com">Email</a> |
-  <a href="https://www.linkedin.com/in/matiasbloisi">LinkedIn</a>
-</p>
+I have 5 years of experience building web and mobile applications, mainly with React, Next.js and TypeScript. I work on projects for clients and on my own products, taking part in everything from defining features to implementation, testing and deployment.
 
-## Resume Summary
+[Email](mailto:matiibloisi@gmail.com) · [LinkedIn](https://www.linkedin.com/in/matiasbloisi/)
 
-This CV summarizes a frontend profile with more than 4 years of experience building scalable web and mobile products.
+## What I work on
 
-I focus on:
+### [Hausy](https://www.smarthausy.com/)
 
-- React, Next.js, React Native and Astro
-- Component-based architecture and TypeScript
-- Performance, SEO and Lighthouse optimization
-- Integrations with Supabase, Firebase, GraphQL and REST APIs
-- UI development with Tailwind, Styled Components and Sass
+**Co-founder and full stack developer — 2025–present**
 
-## Key Numbers
+Hausy helps manage smart apartments through an owner dashboard and an app installed on apartment tablets. It is already in use in a building in Bariloche, Argentina.
 
-- `4+ years` of frontend experience
-- `3` main career stages: Aware Invest, Quuack and Hausy
-- `90+` performance on key projects
-- `70%` performance improvement at GUT agency
-- `Cross-platform` web + mobile with React Native and Next.js
+- Built the dashboard with Next.js and the tablet app with React Native.
+- Developed APIs for the tablets and integrated weather data.
+- Connected Supabase with device management and automations using Raspberry Pi and Home Assistant.
 
-## Featured Experience
+### [AgendaPlus](https://agendaplus.com.ar/)
 
-### Hausy
-`February 2025 - Present`
+**Full stack developer — personal project**
 
-- Smart building management system.
-- Cross-platform development with React Native and Next.js.
-- Supabase integration and Home Assistant automation.
-- Dashboard for energy monitoring and device control.
+A booking and appointment management platform for businesses, built with Next.js, TypeScript, Supabase and PostgreSQL.
 
-### Quuack
-`June 2022 - February 2025`
+- Develop shared UI components and business logic in a monorepo with React and React Native Web.
+- Maintain the database through SQL migrations and use row-level security policies to control access to data.
+- Build APIs for staff management and permissions.
+- Test components and booking flows with Jest, React Testing Library and mocks, using AI tools to help expand tests and catch regressions.
 
-- Web and mobile products focused on scalability.
-- Reusable component architecture.
-- Performance optimization and SEO improvements.
+## Professional experience
 
-### Aware Invest
-`June 2021 - 2022`
+### Glofy — Full Stack Developer for Referity
 
-- Investment platform with interactive financial charts.
-- API integration and scalable architecture.
+**2026 — short-term contract**
 
-## Key Projects
+- Reduced the monthly Vercel bill by up to **60%** by enabling Fluid Compute.
+- Developed frontend and backend features with Next.js 14 and Prisma, including database migrations.
+- Worked on the application redesign, Core Web Vitals improvements and bug fixes.
+- Implemented logic for personalized promotions, trending offers and new arrivals.
+- Added component and integration tests, analyzed bot traffic and reported opportunities to reduce database load.
 
-- **MPERATIV**: revenue marketing platform with React, Redux and Styled Components.
-- **EPIC Aerospace**: landing page with Next.js, Sanity CMS and complete SEO.
-- **Cammionity**: React Native app with theming and centralized state.
-- **GUT agency**: legacy refactor and major performance improvement.
+### Quuack — Frontend Developer
 
-## Stack
+**June 2022–February 2025**
 
-**Frontend:** React, Next.js, React Native, Astro
+Built web and mobile applications alongside design, backend and product teams. Selected projects:
 
-**State:** Redux Toolkit
+- **GUT agency:** refactored components with Next.js and TypeScript, optimized data and image loading, and achieved scores above **90/100 across all four Lighthouse categories**.
+- **Mperativ:** developed a revenue marketing platform with React, Redux and Styled Components.
+- **Cammionity mobile:** built React Native interfaces from Figma designs, with shared themes, state management and backend integrations.
+- **EPIC Aerospace:** built a Next.js landing page with Sanity CMS, SEO improvements and image optimization.
 
-**Styling:** Tailwind, Styled Components, Sass
+### Freelance development
 
-**Backend / APIs:** Supabase, Firebase, GraphQL, REST
+**2021–2022 — Aware Invest and Preztum**
 
-**CMS:** Sanity, Contentful
+At Aware Invest, built an investment platform with React, interactive financial charts using Recharts and API integrations.
 
-**Testing:** Jest
+## Tools I use
 
-**Dev Tools:** Git, GitHub Actions, ESLint, Prettier, Storybook
-
-**Methodologies:** Scrum, Design Thinking
+- **Frontend and mobile:** JavaScript, TypeScript, HTML, CSS, React, Next.js, React Native, Astro, Redux Toolkit.
+- **UI and styling:** Tailwind CSS, Styled Components, Sass, Storybook.
+- **Backend and data:** Node.js, PostgreSQL, SQL, Prisma, Supabase, Firebase, REST APIs, GraphQL, Zod.
+- **Testing:** Jest, Vitest, React Testing Library, mocks, unit and integration tests.
+- **Content and SEO:** Sanity, Contentful, Lighthouse.
+- **Development workflow:** Git, GitHub Actions, Vercel, ESLint, Prettier, AI-assisted development and testing.
 
 ## Education
 
-- Full Stack Web Developer - Henry Bootcamp
-- Web Testing - Platzi
-- Languages: Spanish native, English B1, German A1.2
+- **Full Stack Web Developer** — Henry Bootcamp.
+- **Web Testing** — Platzi.
+
+**SEO courses completed at Platzi in September 2026:**
+
+- Prácticas efectivas para SEO.
+- Fundamentos de Google Search Console para SEO.
+- Fundamentos de SEO y posicionamiento web.
+- Inteligencia artificial para SEO.
+
+## Languages
+
+Spanish: native · English: B1 · German: A1.2
+
+## Get in touch
+
+I'm interested in frontend and full stack opportunities, preferably remote. I'm also open to hybrid arrangements.
+
+You can reach me at [matiibloisi@gmail.com](mailto:matiibloisi@gmail.com).
