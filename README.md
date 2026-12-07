@@ -7,7 +7,6 @@
 <p align="center">
   <a href="mailto:matiibloisi@gmail.com">Email</a> |
   <a href="https://www.linkedin.com/in/matiasbloisi">LinkedIn</a> |
-  <a href="https://github.com/MB-ARG">GitHub</a>
 </p>
 
 ## Resume Summary
