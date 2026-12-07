@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="mailto:matiibloisi@gmail.com">Email</a> |
-  <a href="https://www.linkedin.com/in/matiasbloisi">LinkedIn</a> |
+  <a href="https://www.linkedin.com/in/matiasbloisi">LinkedIn</a>
 </p>
 
 ## Resume Summary
